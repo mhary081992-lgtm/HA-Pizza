@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HA Pizza | Premium Artisanal Pizza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">HA <span>Pizza</span></div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+        </ul>
+        <button class="cta-btn" onclick="openOrderModal('Signature Special')">Order Now</button>
+    </header>
+
+    <section class="hero scroll-reveal">
+        <div class="hero-content">
+            <span class="hero-badge"><i class="fa-solid fa-fire"></i> Fresh & Hot out of oven</span>
+            <h1>The Authentic <span>Italian Taste</span> in Every Slice</h1>
+            <p>We craft our pizzas using generations-old traditional recipes, wood-fired to crispy perfection, loaded with premium mozzarella and fresh, organic ingredients.</p>
+            <div class="hero-btns">
+                <a href="#menu" class="cta-btn scroll-link">View Our Menu</a>
+                <button class="secondary-btn" onclick="openOrderModal('Chef\'s Choice')">Fast Delivery</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://pngimg.com/uploads/pizza/pizza_PNG44090.png" alt="Delicious Pizza">
+        </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+        <div class="section-header scroll-reveal">
+            <span class="section-tagline">Our Menu</span>
+            <h2>Customer Favorites</h2>
+            <p>Hand-tossed, stone-baked, and loaded with rich flavors. Pick your favorite slice today!</p>
+        </div>
+
+        <div class="menu-grid">
+            <div class="pizza-card scroll-reveal">
+                <span class="pizza-badge">Bestseller</span>
+                <div class="pizza-img-holder">
+                    <img src="https://pngimg.com/uploads/pizza/pizza_PNG44049.png" alt="Margherita">
+                </div>
+                <div class="pizza-info">
+                    <h3>Classic Margherita</h3>
+                    <p>Authentic Italian red sauce, fresh premium mozzarella, fresh basil leaves, and a drizzle of olive oil.</p>
+                    <div class="pizza-footer">
+                        <span class="pizza-price">$12.99</span>
+                        <button class="order-icon-btn" onclick="openOrderModal('Classic Margherita')">
+                            <i class="fa-solid fa-cart-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pizza-card scroll-reveal">
+                <span class="pizza-badge spicy-badge">Spicy</span>
+                <div class="pizza-img-holder">
+                    <img src="https://pngimg.com/uploads/pizza/pizza_PNG44062.png" alt="Fiery Pepperoni">
+                </div>
+                <div class="pizza-info">
+                    <h3>Fiery Pepperoni</h3>
+                    <p>Double pepperoni, sliced jalapeños, red chili flakes, mozzarella, and our signature spicy marinara.</p>
+                    <div class="pizza-footer">
+                        <span class="pizza-price">$14.99</span>
+                        <button class="order-icon-btn" onclick="openOrderModal('Fiery Pepperoni')">
+                            <i class="fa-solid fa-cart-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pizza-card scroll-reveal">
+                <span class="pizza-badge veg-badge">Vegetarian</span>
+                <div class="pizza-img-holder">
+                    <img src="https://pngimg.com/uploads/pizza/pizza_PNG44077.png" alt="Garden Veggie">
+                </div>
+                <div class="pizza-info">
+                    <h3>The Garden Feast</h3>
+                    <p>Bell peppers, baby spinach, caramelized onions, black olives, cherry tomatoes, and feta cheese.</p>
+                    <div class="pizza-footer">
+                        <span class="pizza-price">$13.49</span>
+                        <button class="order-icon-btn" onclick="openOrderModal('The Garden Feast')">
+                            <i class="fa-solid fa-cart-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews-section" id="reviews">
+        <div class="section-header scroll-reveal">
+            <span class="section-tagline">Testimonials</span>
+            <h2>What Our Foodies Say</h2>
+        </div>
+
+        <div class="reviews-grid">
+            <div class="review-card scroll-reveal">
+                <i class="fa-solid fa-quote-right quote"></i>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>"Absolutely blew my mind. The crust is thin, crispy on the outside, and soft on the inside. I order from here at least once a week!"</p>
+                <div class="reviewer">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Sarah">
+                    <div class="reviewer-info">
+                        <h4>Sarah Jenkins</h4>
+                        <span>Verified Food Lover</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review-card scroll-reveal">
+                <i class="fa-solid fa-quote-right quote"></i>
+                <div class="stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>"Delivery is lightning fast and the pizza is steaming hot. The Fiery Pepperoni hits the spot perfectly every single time!"</p>
+                <div class="reviewer">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="David">
+                    <div class="reviewer-info">
+                        <h4>David Miller</h4>
+                        <span>Tech Lead & Pizza Fanatic</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">HA <span>Pizza</span></div>
+        <div class="socials">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+        <p>&copy; 2026 HA Pizza. Handcrafted with ❤️ for Pizza Lovers.</p>
+    </footer>
+
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeOrderModal()">&times;</span>
+            <h3>Place Your Order</h3>
+            <form id="orderForm" onsubmit="handleOrderSubmit(event)">
+                <div class="form-group">
+                    <label for="pizzaSelect">Selected Pizza</label>
+                    <select id="pizzaSelect">
+                        <option value="Classic Margherita">Classic Margherita - $12.99</option>
+                        <option value="Fiery Pepperoni">Fiery Pepperoni - $14.99</option>
+                        <option value="The Garden Feast">The Garden Feast - $13.49</option>
+                        <option value="Chef's Choice">Chef's Choice - $15.00</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="userName">Full Name</label>
+                    <input type="text" id="userName" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <label for="userAddress">Delivery Address</label>
+                    <input type="text" id="userAddress" placeholder="Street, City, Zip" required>
+                </div>
+                <button type="submit" class="cta-btn" style="width: 100%; margin-top: 10px;">Confirm Order 🍕</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
